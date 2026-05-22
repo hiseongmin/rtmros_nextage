@@ -39,7 +39,7 @@ import threading
 
 import rospy
 
-from abs_hand_command import AbsractHandCommand
+from .abs_hand_command import AbsractHandCommand
 
 
 class AirhandReleaseThread(threading.Thread):

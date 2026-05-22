@@ -39,8 +39,8 @@ def main():
         def off_handler(req):
             getattr(robot, name)(False)
             return EmptyResponse()
-    	on = rospy.Service("nextage_hand_dio/" + name + "/on", Empty, on_handler)
-    	off = rospy.Service("nextage_hand_dio/" + name + "/off", Empty, off_handler)
+        on = rospy.Service("nextage_hand_dio/" + name + "/on", Empty, on_handler)
+        off = rospy.Service("nextage_hand_dio/" + name + "/off", Empty, off_handler)
         return on, off
     make_on_off_service('turn_handlight_l')
     make_on_off_service('turn_handlight_r')

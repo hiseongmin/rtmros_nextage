@@ -34,7 +34,7 @@
 #
 # Author: Isaac Isao Saito
 
-from abs_hand_command import AbsractHandCommand
+from .abs_hand_command import AbsractHandCommand
 
 
 class HandlightCommand(AbsractHandCommand):
